@@ -10,6 +10,11 @@ that upstream LLVM does not support, with a C library, C++ and the
 system's own API for each. Every repository has its own documentation
 site. For the recent work, see [What is new](news.md).
 
+[![clang-retro](assets/brand/button-88x31.gif){ width="88" height="31" style="image-rendering: pixelated" }](brand.md)
+[![built with clang-retro](assets/brand/badges/built-with.svg)](brand.md)
+
+To link to clang-retro from your site or README, see [Buttons and badges](brand.md).
+
 ```sh
 clang --target=i8086-pc-msdos -Os hello.c -o hello.exe        # MS-DOS
 clang --config=win31.cfg -Os hello.c -o hello.exe             # Windows 3.1
