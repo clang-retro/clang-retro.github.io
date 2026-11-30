@@ -34,3 +34,6 @@
 .md-typeset .grid.cards > ul > li { border-color: var(--md-accent-fg-color--transparent); }
 .md-typeset .grid.cards > ul > li:hover { border-color: var(--md-accent-fg-color); }
 .md-typeset figure img { border: 1px solid var(--md-default-fg-color--lightest); border-radius: 4px; }
+
+/* Pixel-art buttons and badges: keep the native size and sharp pixels. */
+.md-typeset img[src*="assets/brand/"] { image-rendering: pixelated; max-width: none; }
