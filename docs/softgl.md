@@ -85,5 +85,5 @@ clang-retro toolchain.
 
 ## License
 
-The renderer is under the GNU Affero General Public License, version 3
-only. GLU is under the SGI Free Software License B 2.0.
+The renderer is under the Apache License v2.0 with LLVM Exceptions, the
+license of the LLVM Project. GLU is under the SGI Free Software License B 2.0.
