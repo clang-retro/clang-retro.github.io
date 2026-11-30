@@ -77,7 +77,8 @@ linkers and a sysroot for every target below: see
 
 ## License
 
-The SDKs are free software under the GNU Affero General Public License,
-version 3 only. The forks of LLVM, picolibc and JWlink keep their
+The SDKs are free software under the Apache License v2.0 with LLVM
+Exceptions, the license of the LLVM Project. Files in the SDKs that come
+from other projects keep their own licenses. The forks of LLVM, picolibc and JWlink keep their
 upstream licenses. Contributors keep the copyright in their own work and
 sign off their commits under the Developer Certificate of Origin.
