@@ -40,9 +40,24 @@ clang --target=mips-sgi-irix6.5 -static hello.c -o hello      # SGI IRIX
 
 ## Getting started
 
-Most people only need the toolchain package, which has the compiler, the
-linkers and a sysroot for every target below: see
-[the toolchain package](https://clang-retro.github.io/dos-sdk/toolchain/).
+Install the compiler and the sysroots of the targets that you need with
+one command (Linux x86_64). The example installs the DOS and Atari sysroots:
+
+```sh
+curl -fsSL https://clang-retro.github.io/install.sh | sh -s -- dos atari
+export PATH="$HOME/.local/opt/clang-retro/bin:$PATH"
+```
+
+Or use a Docker image, on any host that runs Docker:
+
+```sh
+docker run --rm -v "$PWD:/src" ghcr.io/clang-retro/dos clang -Os hello.c -o hello.exe
+```
+
+[Installing](https://clang-retro.github.io/dos-sdk/install/) has the names
+of the targets and all of the options. The
+[toolchain package](https://clang-retro.github.io/dos-sdk/toolchain/) has the
+compiler, the linkers and a sysroot for every target below, in one download.
 
 | Platform | Target triple | Documentation |
 | --- | --- | --- |
