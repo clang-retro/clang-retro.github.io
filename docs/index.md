@@ -48,6 +48,17 @@ curl -fsSL https://clang-retro.github.io/install.sh | sh -s -- dos atari
 export PATH="$HOME/.local/opt/clang-retro/bin:$PATH"
 ```
 
+To start a CMake project, use the
+[CMake template](https://github.com/clang-retro/cmake-template). Give it
+the name of the platform:
+
+```sh
+cmake -B build -DCLANG_RETRO_TARGET=dos
+cmake --build build
+```
+
+[Start a CMake project](cmake.md) has the names of the platforms.
+
 Or use a Docker image, on any host that runs Docker:
 
 ```sh

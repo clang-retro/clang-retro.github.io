@@ -19,5 +19,6 @@ extra:
 nav:
   - Home: index.md
   - What is new: news.md
+  - Start a CMake project: cmake.md
   - softgl: softgl.md
   - Buttons and badges: brand.md
