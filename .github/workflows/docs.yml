@@ -1,6 +1,6 @@
 # Build the documentation site with MkDocs, for every pull request and push,
 # and publish it on GitHub Pages from the default branch. The site also
-# serves install.sh, the install script of dos-sdk.
+# serves install.sh, the install script of clang-retro/toolchain.
 #
 # Publishing needs Pages turned on once, with "GitHub Actions" as the source
 # (Settings > Pages > Build and deployment). Until then the site is built and
@@ -12,7 +12,7 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
-  # Each day, to take the newest install.sh of dos-sdk.
+  # Each day, to take the newest install.sh of clang-retro/toolchain.
   schedule:
     - cron: '0 6 * * *'
 
@@ -43,11 +43,11 @@ jobs:
       - run: pip install -r .docs/requirements.txt
       - run: mkdocs build --strict
       # https://clang-retro.github.io/install.sh is packaging/install.sh of
-      # dos-sdk's default branch. Check that it is a shell script first.
+      # clang-retro/toolchain's default branch. Check that it is a shell script first.
       - name: Install script
         run: |
           curl -fsSL --retry 5 -o site/install.sh \
-            https://raw.githubusercontent.com/clang-retro/dos-sdk/main/packaging/install.sh
+            https://raw.githubusercontent.com/clang-retro/toolchain/main/packaging/install.sh
           head -1 site/install.sh | grep -qx '#!/bin/sh'
           sh -n site/install.sh
       - name: Is GitHub Pages on?

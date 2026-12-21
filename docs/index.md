@@ -65,10 +65,16 @@ Or use a Docker image, on any host that runs Docker:
 docker run --rm -v "$PWD:/src" ghcr.io/clang-retro/dos clang -Os hello.c -o hello.exe
 ```
 
-[Installing](https://clang-retro.github.io/dos-sdk/install/) has the names
+[Installing](https://clang-retro.github.io/toolchain/install/) has the names
 of the targets and all of the options. The
-[toolchain package](https://clang-retro.github.io/dos-sdk/toolchain/) has the
+[toolchain package](https://clang-retro.github.io/toolchain/toolchain/) has the
 compiler, the linkers and a sysroot for every target below, in one download.
+
+The compiler and the full packages are in the
+[toolchain releases](https://github.com/clang-retro/toolchain/releases/tag/nightly).
+Each SDK has its own sysroots in its own releases, for example
+[amiga-sdk](https://github.com/clang-retro/amiga-sdk/releases/tag/nightly).
+The install script finds them for you.
 
 | Platform | Target triple | Documentation |
 | --- | --- | --- |
@@ -99,7 +105,8 @@ compiler, the linkers and a sysroot for every target below, in one download.
 | [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with the 8086, Z80 and 6502 backends, the retro targets and their drivers | [llvm](https://clang-retro.github.io/llvm/) |
 | [picolibc](https://github.com/clang-retro/picolibc) | The C library, with a layer for each system | [picolibc](https://clang-retro.github.io/picolibc/) |
 | [JWlink](https://github.com/clang-retro/JWlink) | The linker for DOS, Win16, OS/2, CP/M-86 and VxD programs | [JWlink](https://clang-retro.github.io/JWlink/) |
-| [dos-sdk](https://github.com/clang-retro/dos-sdk) | The DOS sysroot, the toolchain packages and the CI that ties it all together | [dos-sdk](https://clang-retro.github.io/dos-sdk/) |
+| [toolchain](https://github.com/clang-retro/toolchain) | The toolchain packages, the install script and the CI that ties it all together | [toolchain](https://clang-retro.github.io/toolchain/) |
+| [dos-sdk](https://github.com/clang-retro/dos-sdk) | The DOS sysroots | [dos-sdk](https://clang-retro.github.io/dos-sdk/) |
 
 ## License
 
