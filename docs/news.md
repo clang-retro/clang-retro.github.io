@@ -4,6 +4,29 @@ This page gives a summary of the work in each repository. The newest
 work is first. Each item links to the documentation, where you can find
 the full information.
 
+## December 2026
+
+### The toolchain has a repository of its own
+
+The compiler, the full packages and the install script are now in
+[clang-retro/toolchain](https://github.com/clang-retro/toolchain). Each
+SDK now has its own sysroots in its own releases, for example
+`m68k-amigaos` in the
+[amiga-sdk releases](https://github.com/clang-retro/amiga-sdk/releases/tag/nightly).
+
+The install script does not change. It gets the compiler and each
+sysroot from the correct release:
+
+```sh
+curl -fsSL https://clang-retro.github.io/install.sh | sh -s -- dos amiga
+```
+
+In GitHub Actions, use
+`clang-retro/toolchain/.github/actions/setup-toolchain@main`. The old
+dos-sdk links continue to operate for some time.
+[Installing](https://clang-retro.github.io/toolchain/install/) tells
+where each file is.
+
 ## November 2026
 
 ### MFC and C++ on the classic Mac OS
