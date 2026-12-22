@@ -6,6 +6,24 @@ the full information.
 
 ## December 2026
 
+### macOS: every release from 10.6 to 27
+
+[macosx-sdk](https://github.com/clang-retro/macosx-sdk) now has a
+sysroot for each release of Mac OS X 10.6 to 10.15 and of macOS 11 to
+27. Each sysroot has the Darwin headers of its release.
+
+The toolchain has the SDK of the newest macOS release, as Xcode has.
+One setting gives the oldest release that a program supports:
+
+```sh
+clang --config=macos11.cfg -mmacos-version-min=13.0 hello.c -o hello
+cmake -B build -DCLANG_RETRO_TARGET=macos11 -DCMAKE_OSX_DEPLOYMENT_TARGET=13.0
+```
+
+The program then starts on macOS 13 and later. clang warns about each
+call to a newer function that is not in an `@available` check. See
+[macOS 11 and later](https://clang-retro.github.io/dos-sdk/mac/macos11/).
+
 ### The toolchain has a repository of its own
 
 The compiler, the full packages and the install script are now in

@@ -22,6 +22,7 @@ clang --config=win95.cfg -O2 hello.c -o hello.exe             # Windows 95
 clang --target=i386-pc-os2 -Os hello.c -o hello.exe           # OS/2
 python3 tools/macapp.py --cpu 68k -o Hello.bin hello.c       # Mac OS, 68k
 clang --target=powerpc-apple-macosx10.4 -O2 hello.c -o hello  # Mac OS X 10.4
+clang --config=macos11.cfg -mmacos-version-min=13.0 hello.c -o hello  # macOS 13 and later
 clang --target=m68k-amigaos -O2 hello.c -o hello              # AmigaOS
 clang --target=m68k-atari-tos -O2 hello.c -o hello.tos        # Atari ST
 clang --target=i8086-unknown-cpm -Os hello.c -o hello.cmd     # CP/M-86
@@ -84,6 +85,8 @@ The install script finds them for you.
 | OS/2 1.x, 2.x to 4.x, ArcaOS | `i8086-pc-os2`, `i386-pc-os2` | [os2-sdk](https://clang-retro.github.io/os2-sdk/) |
 | Classic Mac OS, System 0.1 to 9 | `m68k-apple-macos`, `powerpc-apple-macos9` | [mac-sdk](https://clang-retro.github.io/mac-sdk/) |
 | Mac OS X 10.0 to 10.5, PowerPC and Intel | `powerpc-apple-macosx10.4`, `i386-apple-macosx10.4` | [dos-sdk: Mac OS X](https://clang-retro.github.io/dos-sdk/mac/macosx/) |
+| Mac OS X 10.6 to 10.15, 64-bit Intel | `x86_64-apple-macosx10.6` to `x86_64-apple-macosx10.15` | [macosx-sdk](https://github.com/clang-retro/macosx-sdk) |
+| macOS 11 to 27, Apple silicon and Intel | `macos11.cfg`, `macos11-arm64.cfg`, `macos11-x86_64.cfg` | [dos-sdk: macOS 11 and later](https://clang-retro.github.io/dos-sdk/mac/macos11/) |
 | AmigaOS, Kickstart 1.3 to 3.x | `m68k-amigaos` | [amiga-sdk](https://clang-retro.github.io/amiga-sdk/) |
 | Atari ST, STe, TT and Falcon | `m68k-atari-tos` | [atari-sdk](https://clang-retro.github.io/atari-sdk/) |
 | CP/M-86, CP/M-80 (Z80, 8080 and 8085) | `i8086-unknown-cpm`, `z80-unknown-cpm`, `i8080-unknown-cpm` | [cpm-sdk](https://github.com/clang-retro/cpm-sdk) |
