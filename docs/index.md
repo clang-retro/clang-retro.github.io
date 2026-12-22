@@ -105,9 +105,8 @@ The install script finds them for you.
 
 | Repository | What it is | Documentation |
 | --- | --- | --- |
-| [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with the 8086, Z80 and 6502 backends, the retro targets and their drivers | [llvm](https://clang-retro.github.io/llvm/) |
+| [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with the 8086, Z80 and 6502 backends, the retro targets and their drivers, and lld with the DOS, Win16, OS/2, CP/M-86 and VxD formats | [llvm](https://clang-retro.github.io/llvm/) |
 | [picolibc](https://github.com/clang-retro/picolibc) | The C library, with a layer for each system | [picolibc](https://clang-retro.github.io/picolibc/) |
-| [JWlink](https://github.com/clang-retro/JWlink) | The linker for DOS, Win16, OS/2, CP/M-86 and VxD programs | [JWlink](https://clang-retro.github.io/JWlink/) |
 | [toolchain](https://github.com/clang-retro/toolchain) | The toolchain packages, the install script and the CI that ties it all together | [toolchain](https://clang-retro.github.io/toolchain/) |
 | [dos-sdk](https://github.com/clang-retro/dos-sdk) | The DOS sysroots | [dos-sdk](https://clang-retro.github.io/dos-sdk/) |
 
@@ -115,6 +114,6 @@ The install script finds them for you.
 
 The SDKs are free software under the Apache License v2.0 with LLVM
 Exceptions, the license of the LLVM Project. Files in the SDKs that come
-from other projects keep their own licenses. The forks of LLVM, picolibc and JWlink keep their
+from other projects keep their own licenses. The forks of LLVM and picolibc keep their
 upstream licenses. Contributors keep the copyright in their own work and
 sign off their commits under the Developer Certificate of Origin.
