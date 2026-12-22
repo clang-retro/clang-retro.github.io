@@ -38,6 +38,10 @@ directory and a different name:
 | AIX, AIX PS/2 | `aix` | `aix`, `aixps2` |
 | macOS 11 and later | `macosx` | `macos11`, `macos11-arm64`, `macos11-x86_64` |
 
+For macOS, `CMAKE_OSX_DEPLOYMENT_TARGET` sets the oldest release that
+the program supports, for example `-DCMAKE_OSX_DEPLOYMENT_TARGET=13.0`
+(default 11.0).
+
 The template has the
 [list of all names](https://github.com/clang-retro/cmake-template/blob/main/docs/targets.md)
 and tells [how it works](https://github.com/clang-retro/cmake-template/blob/main/docs/usage.md).
