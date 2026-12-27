@@ -119,7 +119,6 @@ The install script finds them for you.
 | --- | --- | --- |
 | [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with the 8086, Z80 and 6502 back ends, the retro targets and their drivers, and lld with the DOS, Win16, OS/2, CP/M-86 and VxD formats | [llvm](https://clang-retro.github.io/llvm/) |
 | [picolibc](https://github.com/clang-retro/picolibc) | The C library, with a layer for each system | [picolibc](https://clang-retro.github.io/picolibc/) |
-| [JWlink](https://github.com/clang-retro/JWlink) | The linker for some 16-bit targets | [JWlink](https://clang-retro.github.io/JWlink/) |
 | [toolchain](https://github.com/clang-retro/toolchain) | The toolchain packages, the install script and the CI that builds them | [toolchain](https://clang-retro.github.io/toolchain/) |
 | [cmake-template](https://github.com/clang-retro/cmake-template) | A blank CMake project for each platform | [cmake-template](https://github.com/clang-retro/cmake-template) |
 | [tinygo](https://github.com/clang-retro/tinygo) | TinyGo, built with clang-retro, for Go programs on AmigaOS and 32-bit DOS | [tinygo](https://github.com/clang-retro/tinygo/blob/main/docs/clang-retro.md) |
