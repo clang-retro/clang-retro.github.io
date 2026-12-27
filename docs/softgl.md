@@ -57,7 +57,7 @@ instruction. softgl has these designs for the 68000:
 Most of the remaining time is in the floating-point helpers of the
 runtime library. mac-sdk now has faster helpers for single precision,
 in 68000 assembly. Thus softgl is faster on the 68k Mac without changes.
-See [soft float on the 68000](https://clang-retro.github.io/mac-sdk/softfloat/).
+Refer to [soft float on the 68000](https://clang-retro.github.io/mac-sdk/softfloat/).
 
 ## Build and test
 
