@@ -6,14 +6,14 @@ hide:
 # clang-retro
 
 clang-retro brings a current clang and LLVM to 8, 16 and 32-bit systems
-that upstream LLVM does not support, with a C library, C++ and the
-system's own API for each. Every repository has its own documentation
-site. For the recent work, see [What is new](news.md).
+that upstream LLVM does not support. Each system gets a C library, the
+C++ library and its own API. You can redistribute all of the files. For
+the recent work, refer to [What is new](news.md).
 
 [![clang-retro](assets/brand/button-88x31.gif){ width="88" height="31" style="image-rendering: pixelated" }](brand.md)
 [![built with clang-retro](assets/brand/badges/built-with.svg)](brand.md)
 
-To link to clang-retro from your site or README, see [Buttons and badges](brand.md).
+To link to clang-retro from your site or README, refer to [Buttons and badges](brand.md).
 
 ```sh
 clang --target=i8086-pc-msdos -Os hello.c -o hello.exe        # MS-DOS
@@ -77,38 +77,51 @@ Each SDK has its own sysroots in its own releases, for example
 [amiga-sdk](https://github.com/clang-retro/amiga-sdk/releases/tag/nightly).
 The install script finds them for you.
 
-| Platform | Target triple | Documentation |
+| Platform | Target or configuration | Documentation |
 | --- | --- | --- |
 | MS-DOS (8086 and up) | `i8086-pc-msdos` | [dos-sdk](https://clang-retro.github.io/dos-sdk/) |
 | Windows 1.x, 2.x and 3.x | `i8086-pc-win16` | [win16-sdk](https://clang-retro.github.io/win16-sdk/) |
 | Win32s, Windows NT 3.1 to 11, 95/98/ME, VxDs and drivers | `i386-pc-windows*-gnu`, `x86_64-w64-mingw32` | [win32-sdk](https://clang-retro.github.io/win32-sdk/) |
+| Windows CE 5.0 and later, Windows Mobile 5 and later | `wince-arm.cfg`, `wince-x86.cfg`, `wince-mips.cfg`, `wince-sh4.cfg` | [wince-sdk](https://github.com/clang-retro/wince-sdk) |
 | OS/2 1.x, 2.x to 4.x, ArcaOS | `i8086-pc-os2`, `i386-pc-os2` | [os2-sdk](https://clang-retro.github.io/os2-sdk/) |
+| CP/M-86, CP/M-80 (Z80, 8080 and 8085) | `i8086-unknown-cpm`, `z80-unknown-cpm`, `i8080-unknown-cpm` | [cpm-sdk](https://github.com/clang-retro/cpm-sdk) |
 | Classic Mac OS, System 0.1 to 9 | `m68k-apple-macos`, `powerpc-apple-macos9` | [mac-sdk](https://clang-retro.github.io/mac-sdk/) |
-| Mac OS X 10.0 to 10.5, PowerPC and Intel | `powerpc-apple-macosx10.4`, `i386-apple-macosx10.4` | [dos-sdk: Mac OS X](https://clang-retro.github.io/dos-sdk/mac/macosx/) |
-| Mac OS X 10.6 to 10.15, 64-bit Intel | `x86_64-apple-macosx10.6` to `x86_64-apple-macosx10.15` | [macosx-sdk](https://github.com/clang-retro/macosx-sdk) |
-| macOS 11 to 27, Apple silicon and Intel | `macos11.cfg`, `macos11-arm64.cfg`, `macos11-x86_64.cfg` | [dos-sdk: macOS 11 and later](https://clang-retro.github.io/dos-sdk/mac/macos11/) |
+| Mac OS X 10.0 to 10.15, PowerPC and Intel | `powerpc-apple-macosx10.4`, `i386-apple-macosx10.4`, `x86_64-apple-macosx10.6` | [macosx-sdk](https://github.com/clang-retro/macosx-sdk) |
+| macOS 11 to 27, Apple silicon and Intel | `macos11.cfg`, `macos11-arm64.cfg`, `macos11-x86_64.cfg` | [macosx-sdk: macOS 11 and later](https://github.com/clang-retro/macosx-sdk/blob/main/docs/macos11.md) |
+| NeXTSTEP and OPENSTEP, 68k and i386 | `m68k-next-nextstep3` | [nextstep-sdk](https://github.com/clang-retro/nextstep-sdk) |
 | AmigaOS, Kickstart 1.3 to 3.x | `m68k-amigaos` | [amiga-sdk](https://clang-retro.github.io/amiga-sdk/) |
 | Atari ST, STe, TT and Falcon | `m68k-atari-tos` | [atari-sdk](https://clang-retro.github.io/atari-sdk/) |
-| CP/M-86, CP/M-80 (Z80, 8080 and 8085) | `i8086-unknown-cpm`, `z80-unknown-cpm`, `i8080-unknown-cpm` | [cpm-sdk](https://github.com/clang-retro/cpm-sdk) |
+| Philips CD-i | `cdi.cfg` | [cdi-sdk](https://github.com/clang-retro/cdi-sdk) |
+| SGI IRIX, Solaris (SPARC and x86), FreeBSD, NetBSD, OpenBSD and Haiku | `mips-sgi-irix`, `sparc-sun-solaris`, `i386-pc-solaris`, `i386-unknown-freebsd`, `i386-unknown-netbsd` | [unix-sdk](https://github.com/clang-retro/unix-sdk) |
+| SCO UnixWare and OpenServer | `i386-pc-sco` | [sco-sdk](https://github.com/clang-retro/sco-sdk) |
+| IBM AIX 3.2 to 7.2 and AIX PS/2 | `aix.cfg` | [aix-sdk](https://github.com/clang-retro/aix-sdk) |
 | 6502 computers and consoles (C64, Apple II, NES, Atari and more) | `mos` | [mos-sdk](https://github.com/clang-retro/mos-sdk) |
-| SGI IRIX, Solaris (SPARC and x86), FreeBSD and NetBSD (x86) | `mips-sgi-irix`, `sparc-sun-solaris`, `i386-pc-solaris`, `i386-unknown-freebsd`, `i386-unknown-netbsd` | [unix-sdk](https://clang-retro.github.io/unix-sdk/) |
+| Game Boy | `gb.cfg` | [gb-sdk](https://github.com/clang-retro/gb-sdk) |
+| Game Boy Advance | `gba.cfg` | [gba-sdk](https://github.com/clang-retro/gba-sdk) |
+| Nintendo DS | `nds-arm9.cfg`, `nds-arm7.cfg` | [nds-sdk](https://github.com/clang-retro/nds-sdk) |
+| Original Xbox | `xbox.cfg` | [xbox-sdk](https://github.com/clang-retro/xbox-sdk) |
 
 ## Libraries
 
 | Repository | What it is | Documentation |
 | --- | --- | --- |
 | [mfc](https://github.com/clang-retro/mfc) | The MFC API for Win32, 16-bit Windows, classic Mac OS, Mac OS X, macOS and Linux | [mfc](https://clang-retro.github.io/mfc/) |
-| [softgl](https://github.com/clang-retro/softgl) | A software OpenGL 1.1 renderer, for systems with no OpenGL | [softgl](softgl.md) |
+| [softgl](https://github.com/clang-retro/softgl) | A software OpenGL renderer, for systems with no OpenGL | [softgl](softgl.md) |
+| [softgfx](https://github.com/clang-retro/softgfx) | WinG, DirectX and Glide 2.x for Linux, Mac OS X, Windows 3.x and DOS | [softgfx](https://github.com/clang-retro/softgfx) |
+| [softqd3d](https://github.com/clang-retro/softqd3d) | QuickDraw 3D for the classic Mac OS | [softqd3d](https://github.com/clang-retro/softqd3d/tree/classic) |
+| [consoleui](https://github.com/clang-retro/consoleui) | Graphics and text-mode libraries for 16-bit DOS programs | [consoleui](https://github.com/clang-retro/consoleui) |
 | [unicows](https://github.com/clang-retro/unicows) | A free `unicows.dll`, for Unicode programs on Windows 95, 98 and ME | [unicows](https://github.com/clang-retro/unicows) |
+| [rarkit](https://github.com/clang-retro/rarkit) | A small, portable archiver for RAR archives | [rarkit](https://github.com/clang-retro/rarkit) |
 
 ## The toolchain
 
 | Repository | What it is | Documentation |
 | --- | --- | --- |
-| [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with the 8086, Z80 and 6502 backends, the retro targets and their drivers, and lld with the DOS, Win16, OS/2, CP/M-86 and VxD formats | [llvm](https://clang-retro.github.io/llvm/) |
+| [llvm](https://github.com/clang-retro/llvm) | LLVM and clang with the 8086, Z80 and 6502 back ends, the retro targets and their drivers, and lld with the DOS, Win16, OS/2, CP/M-86 and VxD formats | [llvm](https://clang-retro.github.io/llvm/) |
 | [picolibc](https://github.com/clang-retro/picolibc) | The C library, with a layer for each system | [picolibc](https://clang-retro.github.io/picolibc/) |
-| [toolchain](https://github.com/clang-retro/toolchain) | The toolchain packages, the install script and the CI that ties it all together | [toolchain](https://clang-retro.github.io/toolchain/) |
-| [dos-sdk](https://github.com/clang-retro/dos-sdk) | The DOS sysroots | [dos-sdk](https://clang-retro.github.io/dos-sdk/) |
+| [toolchain](https://github.com/clang-retro/toolchain) | The toolchain packages, the install script and the CI that builds them | [toolchain](https://clang-retro.github.io/toolchain/) |
+| [cmake-template](https://github.com/clang-retro/cmake-template) | A blank CMake project for each platform | [cmake-template](https://github.com/clang-retro/cmake-template) |
+| [tinygo](https://github.com/clang-retro/tinygo) | TinyGo, built with clang-retro, for Go programs on AmigaOS and 32-bit DOS | [tinygo](https://github.com/clang-retro/tinygo/blob/main/docs/clang-retro.md) |
 
 ## License
 

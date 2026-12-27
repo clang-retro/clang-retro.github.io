@@ -87,7 +87,7 @@ mac-sdk has these new parts:
 
 On 68k Macs, OpenGL uses [softgl](softgl.md), the new software renderer.
 
-See [mac-sdk](https://clang-retro.github.io/mac-sdk/) and
+Refer to [mac-sdk](https://clang-retro.github.io/mac-sdk/) and
 [MFC on the classic Mac OS](https://clang-retro.github.io/mfc/macos-classic/).
 
 ### Win32 SDK samples on Mac OS X and macOS
@@ -103,7 +103,7 @@ For Mac OS X 10.4, the toolchain now has thread-local variables,
 atomics and libc++ with threads. CI builds the runtime as fat libraries
 for PowerPC and Intel.
 
-See [MFC on Mac OS X](https://clang-retro.github.io/mfc/macosx-10.4/)
+Refer to [MFC on Mac OS X](https://clang-retro.github.io/mfc/macosx-10.4/)
 and [Win32 SDK samples](https://clang-retro.github.io/mfc/sdk-samples/).
 
 ### 16-bit Windows
@@ -126,7 +126,7 @@ win16-sdk and the compiler also have these new parts:
 - DWARF debug information for 16-bit OMF objects.
 - Display minidrivers and installable drivers (`.DRV`).
 
-See [MFC on 16-bit Windows](https://clang-retro.github.io/mfc/win16/)
+Refer to [MFC on 16-bit Windows](https://clang-retro.github.io/mfc/win16/)
 and [win16-sdk](https://clang-retro.github.io/win16-sdk/).
 
 ### softgl, a software OpenGL renderer
@@ -134,7 +134,7 @@ and [win16-sdk](https://clang-retro.github.io/win16-sdk/).
 softgl is a new repository. It is a software renderer for OpenGL 1.1,
 with GLU 1.3. It operates on a 68000 without a floating-point unit.
 MFC uses it for the `wgl` functions on systems that have no OpenGL.
-See [softgl](softgl.md).
+Refer to [softgl](softgl.md).
 
 ### CP/M and the 6502
 
